@@ -1,17 +1,7 @@
 {
  "address": "8610 Brittania Way, Dallas, TX 75243",
  "price": "$425,000",
- "facts": "4 BD · 4 BA · 2,124 SF",
- "agent": {
-  "name": "Nyia Njamfa",
-  "title": "REALTOR® · GRI",
-  "brokerage": "Allie Beth Allman & Associates",
-  "phone": "214-494-9433",
-  "email": "nyia@northtexashomes.com",
-  "web": "northtexashomes.com",
-  "card": "card-candlelite.jpg",
-  "logo": "logo-allie-beth-allman.png"
- },
+ "facts": "4 BD \u00b7 4 BA \u00b7 2,124 SF",
  "photos": {
   "hero": "front.png",
   "big": "living.png",
@@ -25,7 +15,7 @@
  "home": {
   "hero_pos": "50% 55%",
   "bullets": [
-   "4 bedrooms · 4 baths",
+   "4 bedrooms \u00b7 4 baths",
    "2,124 square feet, two stories",
    "End-unit townhome, built 1993",
    "Backs to a greenbelt",
@@ -58,7 +48,7 @@
      ],
      [
       "Seller title credit",
-      "−$2,386"
+      "\u2212$2,386"
      ]
     ],
     "cash": "$33,635"
@@ -79,7 +69,7 @@
      ],
      [
       "Seller title credit",
-      "−$2,386"
+      "\u2212$2,386"
      ]
     ],
     "cash": "$97,228"
